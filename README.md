@@ -1,4 +1,4 @@
-### <a href="https://github.com/NAKANO9331/eco-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arm-dark.svg"><img src="assets/arm-light.svg" alt="A robot arm sorting colored blocks into matching bins" align="right" width="420"></picture></a>NAKANO9331
+### <a href="https://github.com/NAKANO9331/eco-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/block-sorter-dark.svg"><img src="assets/block-sorter-light.svg" alt="A robot arm sorting colored blocks into matching bins" align="right" width="420"></picture></a>NAKANO9331
 
 <a href="https://algorithm-learning-two.vercel.app/u/nakano9331"><img src="https://algorithm-learning-two.vercel.app/u/nakano9331/card.svg" alt="LeetCode practice history on Stack" width="420" align="right"></a>Hi! I hold a bachelor's degree in Computer Science from XJTU and am now a master's student at NTHU. I'm happy to learn about technology together with everyone here.
 
@@ -14,7 +14,7 @@ Human-AI learning · Spatio-temporal ML
 [eco-robot](https://github.com/NAKANO9331/eco-robot): a voice-controlled sorting arm<br>
 [Traffica](https://github.com/NAKANO9331/Traffica): weather-aware traffic forecasts<br>
 [FlowImpute](https://github.com/NAKANO9331/FlowImpute): fills gaps in traffic data<br>
-[stack](https://github.com/NAKANO9331/stack): spaced repetition for LeetCode
+[stack](https://github.com/NAKANO9331/stack): spaced repetition for LeetCode<br clear="all">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/python-dark.svg"><img src="assets/python-light.svg" alt="Python" title="Python" width="30"></picture>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
