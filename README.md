@@ -1,4 +1,4 @@
-### <a href="https://github.com/NAKANO9331/eco-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arm-dark.svg"><img src="assets/arm-light.svg" alt="A robot arm moving a block" align="right" width="420"></picture></a>NAKANO9331
+### <a href="https://github.com/NAKANO9331/eco-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arm-dark.svg"><img src="assets/arm-light.svg" alt="A robot arm sorting colored blocks into matching bins" align="right" width="420"></picture></a>NAKANO9331
 
 <a href="https://algorithm-learning-two.vercel.app/u/nakano9331"><img src="https://algorithm-learning-two.vercel.app/u/nakano9331/card.svg" alt="LeetCode practice history on Stack" width="420" align="right"></a>Hi! I hold a bachelor's degree in Computer Science from XJTU and am now a master's student at NTHU. I'm happy to learn about technology together with everyone here.
 
